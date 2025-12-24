@@ -1,29 +1,29 @@
 Plume utilizes environment variables for the majority of it's configuration. This page aims to be an exhaustive list of supported environment variables and their functions.
 
-### `APP_DEBUG`
+## `APP_DEBUG`
 
 Enable application debugging and display error messages.
 
 > [!CAUTION]
 > It is recommended that debug remains OFF unless troubleshooting an issue. Leaving this enabled WILL cause leakage of sensitive server information.
 
-#### Possible Values
+### Possible Values
 
 `true` or `false`
 
-#### Default Value
+### Default Value
 
 `false`
 
-### `DATE_FORMAT`
+## `DATE_FORMAT`
 
 The format used for rendering post publish dates in the application.
 
-#### Possible values
+### Possible values
 
 See the [PHP `date` format documentation](https://www.php.net/manual/en/function.date.php#refsect1-function.date-parameters) for possible values.
 
-#### Default value
+### Default value
 
 `Y-m-d H:i:s`
 
